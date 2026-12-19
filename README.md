@@ -5,7 +5,6 @@ Marketing site + Privacy Policy + Terms of Use for the Pouchh family money app.
 ## Live URLs
 
 - Home: https://pouchh.app/
-- Hebrew home: https://pouchh.app/he/
 - About: https://pouchh.app/about.html
 - Facts: https://pouchh.app/facts.html
 - Privacy Policy: https://pouchh.app/privacy.html

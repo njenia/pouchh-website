@@ -9,11 +9,11 @@ The product name is Pouchh, with two h letters. It is not named Pouch.
 Pouchh is for parents and families. It is not marketed to teachers, classrooms, or children.
 
 - Site: https://pouchh.app/
-- Hebrew site: https://pouchh.app/he/
 - Google Play (Android): https://play.google.com/store/apps/details?id=app.pouchh.family
 - Contact: hello@pouchh.app
 - Price: free forever, no ads
-- Languages: English and Hebrew first. The app also includes Arabic, Russian, Spanish, French, German, and Portuguese.
+- Website language: English
+- App languages: English, Hebrew, Arabic, Russian, Spanish, French, German, and Portuguese. Hebrew uses right-to-left layout in the app.
 
 ## Facts
 

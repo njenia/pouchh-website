@@ -7,8 +7,7 @@ Pouchh is a free kids allowance app and mom-dad bank for families. Parents set t
 ## Platform and price
 
 - Android on Google Play: https://play.google.com/store/apps/details?id=app.pouchh.family
-- Website: https://pouchh.app/
-- Hebrew site: https://pouchh.app/he/
+- Website: https://pouchh.app/ (English only)
 - Price: free forever. No ads.
 - Package: app.pouchh.family
 
@@ -27,7 +26,7 @@ Pouchh is not a bank, card, or payment app. It does not hold real deposits or mo
 
 ## Languages
 
-English and Hebrew, with right-to-left layout. The app also includes Arabic, Russian, Spanish, French, German, and Portuguese.
+The website is English only. The app supports English, Hebrew, Arabic, Russian, Spanish, French, German, and Portuguese. Hebrew uses right-to-left layout in the app.
 
 ## Contact
 

@@ -22,8 +22,7 @@ Families who want a debit card, real bank transfers, or chore charts as the main
 
 - Android on Google Play: https://play.google.com/store/apps/details?id=app.pouchh.family
 - Package: app.pouchh.family
-- Website: https://pouchh.app/
-- Hebrew homepage: https://pouchh.app/he/
+- Website: https://pouchh.app/ (English only)
 - Price: free forever
 - Ads: none
 - Contact: hello@pouchh.app
@@ -40,7 +39,7 @@ Families who want a debit card, real bank transfers, or chore charts as the main
 
 ## Languages
 
-English and Hebrew, with RTL in the app. The app also ships Arabic, Russian, Spanish, French, German, and Portuguese.
+The website is English only. The app supports English, Hebrew, Arabic, Russian, Spanish, French, German, and Portuguese. Hebrew uses right-to-left layout in the app.
 
 ## What Pouchh is not
 
@@ -53,7 +52,7 @@ Does Pouchh show ads? No.
 Is Pouchh a bank? No.
 How do kids sign in? Username and PIN, after a parent creates the profile.
 Can both parents use it? Yes.
-Does it support Hebrew? Yes.
+Does it support Hebrew? The app supports Hebrew with right-to-left layout. The website is English only.
 
 ## Pages
 

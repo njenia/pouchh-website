@@ -221,28 +221,6 @@ h3 {
   width: auto;
 }
 
-.play-badge-he img {
-  height: 5.6rem;
-}
-
-body.he,
-body.he h1,
-body.he h2,
-body.he h3 {
-  font-family: "Heebo", "Segoe UI", sans-serif;
-}
-
-html[dir="rtl"] nav a::after {
-  left: 100%;
-  right: 0;
-  transition: left 0.25s ease;
-}
-
-html[dir="rtl"] nav a:hover::after,
-html[dir="rtl"] nav a[aria-current="page"]::after {
-  left: 0;
-}
-
 .faq {
   width: min(100% - 2rem, var(--wide));
   margin: 0 auto;

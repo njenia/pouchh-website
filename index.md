@@ -7,7 +7,7 @@ Financial literacy, practiced at home. Parents set the rules. Kids practice with
 - Free forever. No ads.
 - Not a real bank.
 - Android: https://play.google.com/store/apps/details?id=app.pouchh.family
-- Hebrew: https://pouchh.app/he/
+- Website: English only, https://pouchh.app/
 
 ## FAQ
 
@@ -16,6 +16,6 @@ Does Pouchh show ads? No. Pouchh has no ads.
 Is Pouchh a bank? No. Real cash stays with the parents.
 How do kids sign in? Username and PIN.
 Can both parents use Pouchh? Yes. They share one family ledger.
-Does Pouchh support Hebrew? Yes, with right-to-left layout.
+Does Pouchh support Hebrew? The app supports Hebrew with right-to-left layout. The website is English only.
 
 Full facts: https://pouchh.app/facts.md
