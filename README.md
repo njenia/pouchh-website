@@ -20,7 +20,7 @@ Marketing site + Privacy Policy + Terms of Use for the Pouchh family money app.
 
 Cloudflare Pages deploys replace the whole site from this folder. Keep `auth.html`, `open.html`, and `delete-account.html` in the repo so confirm-email and welcome links can open the app.
 
-Do not upload `.env`, `.wrangler/`, or `.git/` with `wrangler pages deploy`. Deploy a clean copy of the public files only.
+Do not upload `.env`, `.wrangler/`, or `.git/` with `wrangler pages deploy`. Deploy a clean copy of the public files only. Wrangler does not skip `.env` just because Git ignores it.
 
 ## Contact
 
