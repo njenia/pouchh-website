@@ -197,6 +197,37 @@ h3 {
   margin-top: 1.6rem;
 }
 
+.play-cta {
+  margin-top: 1.5rem;
+}
+
+.play-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.95rem;
+  line-height: 0;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+.play-badge:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+}
+
+.play-badge img {
+  display: block;
+  height: 3.75rem;
+  width: auto;
+}
+
+.play-trademark {
+  width: min(100%, var(--wide));
+  margin: 0.65rem auto 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .btn {
   display: inline-block;
   padding: 0.85rem 1.25rem;
@@ -439,6 +470,15 @@ code {
 
   .cta-row {
     justify-content: center;
+  }
+
+  .play-cta {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .site-footer .play-trademark {
+    text-align: center;
   }
 
   .feature-rail {
