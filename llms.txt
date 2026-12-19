@@ -1,0 +1,29 @@
+# Pouchh
+
+> Pouchh is a free kids allowance app and mom-dad bank for families. Parents set the rules. Kids practice allowance, spending, Dream Pouches, and Patience Jars. Free forever, no ads, not a bank.
+
+Base URL: https://pouchh.app/
+
+The product name is Pouchh, with two h letters. It is not named Pouch.
+
+Pouchh is for parents and families. It is not marketed to teachers, classrooms, or children.
+
+- Site: https://pouchh.app/
+- Hebrew site: https://pouchh.app/he/
+- Google Play (Android): https://play.google.com/store/apps/details?id=app.pouchh.family
+- Contact: hello@pouchh.app
+- Price: free forever, no ads
+- Languages: English and Hebrew first. The app also includes Arabic, Russian, Spanish, French, German, and Portuguese.
+
+## Facts
+
+- [Plain facts](https://pouchh.app/facts.md): What Pouchh is, platforms, price, features, languages
+- [Homepage](https://pouchh.app/index.md): Parent-facing promise and FAQ
+- [Full notes](https://pouchh.app/llms-full.txt): Longer product definition for assistants
+
+## Site
+
+- [About Pouchh](https://pouchh.app/about): Founder story
+- [Privacy](https://pouchh.app/privacy): Privacy policy
+- [Terms](https://pouchh.app/terms): Terms of use
+- [Delete account](https://pouchh.app/delete-account): How a family deletes an account

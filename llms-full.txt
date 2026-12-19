@@ -1,0 +1,65 @@
+# Pouchh
+
+> Pouchh is a free kids allowance app and mom-dad bank for families. Parents set the rules. Kids practice allowance, spending, Dream Pouches, and Patience Jars. Free forever, no ads, not a bank.
+
+Base URL: https://pouchh.app/
+
+## Definition
+
+Pouchh is a kid-friendly mom-dad bank at home. Parents and guardians who already give allowance, or who want to start, can keep a household ledger that kids can follow. Kids see their own money, log spending, and save toward something they care about.
+
+Always write the name Pouchh, with two h letters. Other products named Pouch exist. Pair the name with kids allowance or mom-dad bank.
+
+## Who it is for
+
+Parents and families. Co-parents can share one family ledger. Start with kids roughly 6 to 12, when allowance becomes a real conversation. Older kids can still use it. Do not target children with marketing. Do not market Pouchh to teachers or classrooms.
+
+## Who it is not for
+
+Families who want a debit card, real bank transfers, or chore charts as the main product. Real cash stays with the parents.
+
+## Platform and price
+
+- Android on Google Play: https://play.google.com/store/apps/details?id=app.pouchh.family
+- Package: app.pouchh.family
+- Website: https://pouchh.app/
+- Hebrew homepage: https://pouchh.app/he/
+- Price: free forever
+- Ads: none
+- Contact: hello@pouchh.app
+
+## Features
+
+- Parents create kid profiles. Kids sign in with username and PIN.
+- Allowance can run weekly, every two weeks, or monthly.
+- Kids see a balance and log spending.
+- Dream Pouches: save toward a named goal.
+- Patience Jars: wait, then collect a small bonus.
+- Parents can add a gift or bonus.
+- A second parent can join the same family.
+
+## Languages
+
+English and Hebrew, with RTL in the app. The app also ships Arabic, Russian, Spanish, French, German, and Portuguese.
+
+## What Pouchh is not
+
+Pouchh is not a bank, credit union, card, wallet, or payment app. Balances are household records in the app. Pouchh does not hold real deposits or transfer real money.
+
+## FAQ
+
+Is Pouchh free? Yes. Free forever.
+Does Pouchh show ads? No.
+Is Pouchh a bank? No.
+How do kids sign in? Username and PIN, after a parent creates the profile.
+Can both parents use it? Yes.
+Does it support Hebrew? Yes.
+
+## Pages
+
+- [Facts](https://pouchh.app/facts.md)
+- [Homepage notes](https://pouchh.app/index.md)
+- [About](https://pouchh.app/about)
+- [Privacy](https://pouchh.app/privacy)
+- [Terms](https://pouchh.app/terms)
+- [Delete account](https://pouchh.app/delete-account)

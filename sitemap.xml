@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pouchh.app/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pouchh.app/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://pouchh.app/he/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pouchh.app/" />
+  </url>
+  <url>
+    <loc>https://pouchh.app/he/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pouchh.app/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://pouchh.app/he/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pouchh.app/" />
+  </url>
+  <url>
+    <loc>https://pouchh.app/about</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pouchh.app/facts</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pouchh.app/privacy</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pouchh.app/terms</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://pouchh.app/delete-account</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+</urlset>
